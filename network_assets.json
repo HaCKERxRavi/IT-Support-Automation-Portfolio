@@ -1,0 +1,12 @@
+{
+    "ScanEngine": "Python-Subprocess-Ping-v2",
+    "ScanTimestamp": "2026-06-18 14:34:19",
+    "TargetSubnet": "10.136.184.0/24",
+    "DiscoveredInfrastructure": [
+        {
+            "ip": "10.136.184.91",
+            "device_type": "Host Laptop",
+            "status": "ONLINE"
+        }
+    ]
+}
